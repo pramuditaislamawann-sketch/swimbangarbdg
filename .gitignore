@@ -1,0 +1,14 @@
+node_modules/
+.env
+.env.*
+!.env.example
+!.env.production.example
+!.env.vercel.example
+*.sqlite
+*.sqlite-*
+db.json
+logs/
+*.log
+.DS_Store
+.vercel/
+npm-debug.log*
